@@ -1,0 +1,6 @@
+{
+  "name": "قيصر | CAESAR",
+  "description": "منصة قيصر الملكية للمسابقات والجوائز والألعاب المجانية بنظام نقاط مايار كوينز.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

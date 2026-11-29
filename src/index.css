@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Cairo", system-ui, -apple-system, sans-serif;
+    --font-sans: "Tajawal", system-ui, -apple-system, sans-serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+    --sky-bg: #0c335c;
+    --sky-well: #082340;
+    --sky-surface: rgba(13, 50, 89, 0.72);
+    --sky-elevated: rgba(18, 66, 114, 0.78);
+    --sky-accent: #38bdf8;
+    --sky-accent-hover: #7dd3fc;
+    --sky-accent-soft: #bae6fd;
+    --sky-text: #f0f8ff;
+    --sky-text-secondary: #d7ecfc;
+    --sky-text-muted: #a6cbe8;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--sky-bg);
+    color: var(--sky-text);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #7dd3fc;
+    outline-offset: 2px;
+  }
+}
+
+.scifi-glass {
+  background-color: rgba(12, 46, 84, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow:
+    inset 0 1px 0 rgba(224, 242, 254, 0.22),
+    0 12px 32px rgba(4, 20, 42, 0.28);
+}
+
+@keyframes ufoDriftSlow {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(14px, -8px, 0);
+  }
+}
+
+@keyframes ufoDriftAlt {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(-12px, 7px, 0);
+  }
+}
+
+.ufo-drift-slow {
+  animation: ufoDriftSlow 11s ease-in-out infinite;
+}
+
+.ufo-drift-alt {
+  animation: ufoDriftAlt 13s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Custom bright sky-blue stratosphere scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #092442;
+}
+::-webkit-scrollbar-thumb {
+  background: #256396;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #38bdf8;
+}

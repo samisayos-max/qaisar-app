@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="sovereignBg" cx="50%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#0B274F" />
+      <stop offset="55%" stop-color="#05132B" />
+      <stop offset="100%" stop-color="#01081A" />
+    </radialGradient>
+    <linearGradient id="goldLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF3B0" />
+      <stop offset="48%" stop-color="#E5B95C" />
+      <stop offset="100%" stop-color="#9A6B19" />
+    </linearGradient>
+    <linearGradient id="goldDark" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D4A449" />
+      <stop offset="100%" stop-color="#6B470D" />
+    </linearGradient>
+    <linearGradient id="titaniumShield" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#1E3554" />
+      <stop offset="55%" stop-color="#0C1C33" />
+      <stop offset="100%" stop-color="#050D1A" />
+    </linearGradient>
+    <linearGradient id="cyanOptic" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BAE6FD" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <linearGradient id="orbitGold" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B78328" />
+      <stop offset="40%" stop-color="#FFF2B2" />
+      <stop offset="75%" stop-color="#E0AE4C" />
+      <stop offset="100%" stop-color="#8A5E14" />
+    </linearGradient>
+  </defs>
+
+  <!-- Midnight obsidian sapphire badge -->
+  <rect width="128" height="128" rx="28" fill="url(#sovereignBg)" />
+  <rect x="3" y="3" width="122" height="122" rx="25" stroke="url(#goldLight)" stroke-opacity="0.24" stroke-width="1.2" />
+
+  <!-- Back orbital halo arc -->
+  <path
+    d="M23 76 C 14 60, 38 35, 76 28 C 98 24, 111 32, 108 45"
+    stroke="url(#cyanOptic)"
+    stroke-width="3.2"
+    stroke-linecap="round"
+    opacity="0.88"
+  />
+  <path
+    d="M20 79 C 10 60, 37 31, 78 24 C 102 20, 115 30, 111 46"
+    stroke="url(#orbitGold)"
+    stroke-width="4.2"
+    stroke-linecap="round"
+    opacity="0.92"
+  />
+
+  <!-- Lower faceted titanium & gold shield base -->
+  <path d="M40 66 H88 C86 84, 77 96, 64 103 C51 96, 42 84, 40 66 Z" fill="url(#titaniumShield)" stroke="url(#goldLight)" stroke-width="3" stroke-linejoin="round" />
+  <path d="M64 66 V101" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2" />
+
+  <!-- Architectural faceted Imperial Crown -->
+  <!-- Secondary rear crown spires -->
+  <polygon points="44,58 49,38 56,56" fill="url(#goldDark)" />
+  <polygon points="84,58 79,38 72,56" fill="url(#goldDark)" />
+
+  <!-- Main geometric crown body (left highlight / right depth facet) -->
+  <polygon points="34,34 50,51 64,23 64,63 39,63" fill="url(#goldLight)" stroke="#FFF3B0" stroke-opacity="0.5" stroke-width="0.8" stroke-linejoin="round" />
+  <polygon points="94,34 78,51 64,23 64,63 89,63" fill="url(#goldDark)" stroke="#E5B95C" stroke-opacity="0.45" stroke-width="0.8" stroke-linejoin="round" />
+
+  <!-- Luminous ice-cyan precision optic crown inlay -->
+  <polyline
+    points="36,37 50,53 64,27 78,53 92,37"
+    stroke="url(#cyanOptic)"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Front sweeping gyroscopic orbital ring -->
+  <path
+    d="M21 77 C 28 93, 66 86, 94 64 C 109 52, 114 40, 108 33"
+    stroke="url(#cyanOptic)"
+    stroke-width="5.5"
+    stroke-linecap="round"
+    opacity="0.92"
+  />
+  <path
+    d="M19 80 C 28 97, 68 90, 97 67 C 113 54, 118 40, 110 31"
+    stroke="url(#orbitGold)"
+    stroke-width="6.5"
+    stroke-linecap="round"
+  />
+</svg>
