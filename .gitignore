@@ -7,3 +7,11 @@ coverage/
 .env*
 !.env.example
 data/
+
+# QAISAR database protection
+data/*.db
+data/*.db-wal
+data/*.db-shm
+backups/*.db
+backups/*.db-wal
+backups/*.db-shm
