@@ -10,7 +10,7 @@ services:
       - key: NODE_ENV
         value: production
       - key: DATABASE_PATH
-        value: data/qaisar.db
+        value: data/caesar.db
       - key: ADMIN_PASSCODE
         sync: false
       - key: GEMINI_API_KEY
