@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: caesar-app
+    name: qaisar-app
     runtime: node
     plan: free
     buildCommand: npm install --include=dev && npm run build
@@ -10,7 +10,7 @@ services:
       - key: NODE_ENV
         value: production
       - key: DATABASE_PATH
-        value: data/caesar.db
+        value: data/qaisar.db
       - key: ADMIN_PASSCODE
         sync: false
       - key: GEMINI_API_KEY
