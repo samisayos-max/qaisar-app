@@ -541,7 +541,7 @@ apiRouter.post('/auth/register', authLimiter, (req: Request, res: Response) => {
     verificationCode.trim().length > 0
   ) {
     const verif = verifyChallengeCode(challengeId.trim(), cleanPhone, 'register', verificationCode);
-    if (!verif.ok) {
+    if (verif.ok === false) {
       res.status(400).json({ error: verif.error });
       return;
     }
@@ -715,7 +715,7 @@ apiRouter.post('/auth/login', authLimiter, (req: Request, res: Response) => {
     verificationCode.trim().length > 0
   ) {
     const verif = verifyChallengeCode(challengeId.trim(), user.phone, 'login', verificationCode);
-    if (!verif.ok) {
+    if (verif.ok === false) {
       res.status(400).json({ error: verif.error });
       return;
     }
@@ -4104,7 +4104,7 @@ apiRouter.post('/admin/lotto', requireAdmin, (req: Request, res: Response) => {
   let presetJson: string | null = null;
   if (Array.isArray(presetNumbers) && presetNumbers.length > 0) {
     const validated = validateLottoWinningNumbers(presetNumbers, maxNum, pickCnt);
-    if (!validated.ok) {
+    if (validated.ok === false) {
       res.status(400).json({ error: validated.error });
       return;
     }
@@ -4187,7 +4187,7 @@ apiRouter.put('/admin/lotto/:id/preset-numbers', requireAdmin, (req: Request, re
   }
 
   const validated = validateLottoWinningNumbers(rawNumbers, round.max_number, round.pick_count);
-  if (!validated.ok) {
+  if (validated.ok === false) {
     res.status(400).json({ error: validated.error });
     return;
   }
@@ -4243,7 +4243,7 @@ apiRouter.post('/admin/lotto/:id/execute', requireAdmin, (req: Request, res: Res
 
     if (Array.isArray(bodyWinningNumbers) && bodyWinningNumbers.length > 0) {
       const validated = validateLottoWinningNumbers(bodyWinningNumbers, round.max_number, round.pick_count);
-      if (!validated.ok) {
+      if (validated.ok === false) {
         return { status: 400, error: validated.error };
       }
       winningNumbers = validated.numbers;
